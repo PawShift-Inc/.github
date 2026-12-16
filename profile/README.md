@@ -1,5 +1,9 @@
 # PawShift Inc.
 
+<p align="center">
+  <img src="Galactic_v2_stack_dark.png" alt="Galaxy Gamedev Framework Logo"/>
+</p>
+
 <!--
 
 **Here are some ideas to get you started:**
