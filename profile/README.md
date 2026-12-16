@@ -1,7 +1,7 @@
 # PawShift Inc.
 
 <p align="center">
-  <img src="Galactic_v2_stack_dark.png" alt="Galaxy Gamedev Framework Logo"/>
+  <img width=„200“ src="Galactic_v2_stack_dark.png" alt="Galaxy Gamedev Framework Logo"/>
 </p>
 
 <!--
